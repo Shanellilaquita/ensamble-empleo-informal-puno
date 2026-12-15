@@ -13,7 +13,7 @@ usando características personales, educativas y laborales de la ENAHO 2025.
 3. Interpretar qué variables explican la informalidad.
 
 ## Datos
-ENAHO 2025 (INEI), módulos 03 (Educación) y 05 (Empleo e ingresos).
+ENAHO 2025 (INEI), módulos 03 (Educación), 05 (Empleo e ingresos) y 04 (salud).
 Los datos crudos no se incluyen por su tamaño; ver sección de reproducción al final
 
 ## Estructura
