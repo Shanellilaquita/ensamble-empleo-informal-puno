@@ -1,0 +1,21 @@
+objetivo,modelo,roc_auc,pr_auc_formal,f1_formal,recall_formal,precision_formal,roc_auc_sd,pr_auc_formal_sd,f1_formal_sd,recall_formal_sd,precision_formal_sd
+informal,Referencia (todos informales),0.5,0.119,0.0,0.0,0.0,0.0,0.002,0.0,0.0,0.0
+informal,Regresion logistica,0.99,0.953,0.838,0.928,0.768,0.005,0.019,0.027,0.041,0.053
+informal,Arbol poco profundo,0.957,0.805,0.744,0.931,0.624,0.031,0.097,0.06,0.053,0.08
+informal,Arbol profundo,0.896,0.689,0.814,0.817,0.816,0.037,0.082,0.055,0.074,0.069
+informal_seguro,Referencia (todos informales),0.5,0.08,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+informal_seguro,Regresion logistica,0.972,0.759,0.669,0.904,0.534,0.012,0.098,0.051,0.079,0.055
+informal_seguro,Arbol poco profundo,0.911,0.517,0.554,0.873,0.41,0.043,0.077,0.056,0.083,0.06
+informal_seguro,Arbol profundo,0.785,0.408,0.607,0.602,0.622,0.047,0.074,0.065,0.096,0.067
+informal,Bagging de arboles,0.978,0.934,0.858,0.83,0.892,0.016,0.032,0.05,0.072,0.056
+informal,Random Forest,0.987,0.941,0.849,0.86,0.842,0.008,0.027,0.047,0.067,0.058
+informal,Gradient Boosting,0.987,0.942,0.848,0.91,0.798,0.007,0.024,0.028,0.051,0.052
+informal,XGBoost,0.989,0.95,0.851,0.919,0.796,0.007,0.022,0.027,0.048,0.057
+informal,Voting (promedio),0.99,0.954,0.863,0.916,0.82,0.006,0.021,0.028,0.049,0.053
+informal,Stacking,0.99,0.953,0.848,0.926,0.785,0.006,0.021,0.031,0.037,0.061
+informal_seguro,Bagging de arboles,0.954,0.752,0.642,0.587,0.722,0.026,0.069,0.069,0.096,0.081
+informal_seguro,Random Forest,0.968,0.793,0.698,0.807,0.619,0.012,0.061,0.062,0.072,0.072
+informal_seguro,Gradient Boosting,0.967,0.779,0.67,0.835,0.563,0.012,0.073,0.055,0.088,0.055
+informal_seguro,XGBoost,0.968,0.763,0.661,0.847,0.544,0.015,0.089,0.062,0.077,0.063
+informal_seguro,Voting (promedio),0.973,0.802,0.694,0.862,0.583,0.011,0.069,0.06,0.08,0.065
+informal_seguro,Stacking,0.973,0.802,0.661,0.911,0.521,0.011,0.069,0.042,0.058,0.05
